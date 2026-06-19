@@ -1,1 +1,0 @@
-savedcmd_/home/nihil/ringchar/kernel/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/nihil/ringchar/kernel/Module.symvers -T /home/nihil/ringchar/kernel/modules.order -i Module.symvers -e 
