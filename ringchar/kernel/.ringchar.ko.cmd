@@ -1,0 +1,1 @@
+savedcmd_/home/nihil/ringchar/kernel/ringchar.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/nihil/ringchar/kernel/ringchar.ko /home/nihil/ringchar/kernel/ringchar.o /home/nihil/ringchar/kernel/ringchar.mod.o
